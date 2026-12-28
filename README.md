@@ -3,17 +3,17 @@
 Native Windows x64 reimplementation compiled with .NET 10 Native AOT (**no external emulator required**).
 **100% free to play** — no telemetry, no network access, and **no ROM or copyrighted assets included**.
 
-> **[Download Latest Release (v0.1.0)](https://github.com/Undeon/tg2-recomp/releases/latest)** · **[Report a Bug (Issues)](https://github.com/Undeon/tg2-recomp/issues)** · **[Support on Patreon](https://www.patreon.com/Undeon)**
+> **[Download Latest Release (v0.1.1)](https://github.com/Undeon/tg2-recomp/releases/latest)** · **[Report a Bug (Issues)](https://github.com/Undeon/tg2-recomp/issues)** · **[Support on Patreon](https://www.patreon.com/Undeon)**
 
 ---
 
-## Latest Build — `v0.1.0`
+## Latest Build — `v0.1.1`
 
-- **Archive:** `TopGear2-Recomp-win-x64.zip` (`1.1 MB` / `1,148,864` bytes)
-  - SHA-256: `6A7C452BC53F7C4AC72EB13E641EEB3198D0AD3C4C5A75948C91176A76EBA524`
-- **Executable:** `Top Gear 2 Recomp.exe` (`2.17 MB` / `2,272,768` bytes)
-  - SHA-256: `7E8717BE4D68611FAA76ACBB5F7F8172AAF6297085D1FAA3C8A45DC6DDD63EC6`
-- **VirusTotal:** **0 / 70** detections — [View Report](https://www.virustotal.com/gui/file/7e8717be4d68611faa76acbb5f7f8172aaf6297085d1faa3c8a45dc6ddd63ec6)
+- **Archive:** `TopGear2-Recomp-win-x64.zip` (2.2 MB / 2301815 bytes)
+  - SHA-256: `82F1DA5BF4EC78FFDA780B9370CBDEF57C9CA277887FCE361A30370919FE6821`
+- **Executable:** `Top Gear 2 Recomp.exe` (2.14 MB / 2242560 bytes)
+  - SHA-256: `826ABA13F9C3A5ACA49432B5827A4A237E70C94EC5C425AC86C1B20BBF7C250C`
+- **VirusTotal:** **0 / 69** detections — [View Report](https://www.virustotal.com/gui/file/826aba13f9c3a5aca49432b5827a4a237e70c94ec5c425ac86c1b20bbf7c250c)
 
 > Windows SmartScreen may show a warning on first launch (*More info* → *Run anyway*).
 
