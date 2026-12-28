@@ -47,7 +47,7 @@ The game is and will always remain free. If you'd like to support development, s
 
 - Reimplementação nativa para Windows x64 (.NET 10 Native AOT), **sem emulador** e **100% gratuita**.
 - **Sem ROM, sem telemetria e sem acesso à internet.**
-- **VirusTotal (`v0.1.0`):** **0 / 70** — [Ver relatório](https://www.virustotal.com/gui/file/7e8717be4d68611faa76acbb5f7f8172aaf6297085d1faa3c8a45dc6ddd63ec6).
+- **VirusTotal (`v0.1.1`):** **0 / 69** — [Ver relatório](https://www.virustotal.com/gui/file/826aba13f9c3a5aca49432b5827a4a237e70c94ec5c425ac86c1b20bbf7c250c).
 - **Como rodar:** baixe o `.zip` em **[Releases](https://github.com/Undeon/tg2-recomp/releases/latest)**, coloque sua cópia limpa No-Intro de *Top Gear 2 (USA)* (qualquer nome `.sfc`/`.smc`, `1.048.576` bytes, SHA-256 acima) na pasta `rom/` ou ao lado de `Top Gear 2 Recomp.exe` e execute.
 - **Idioma:** para português, altere `Language=en-US` para `Language=pt-BR` no `TopGear2.cfg`.
 - **Código fechado:** o código-fonte é privado para evitar reaproveitamento não autorizado. Este repositório centraliza downloads oficiais e relatos de bugs (**Issues**).
