@@ -13,6 +13,13 @@ The project aims to preserve the original gameplay while introducing modern impr
 
 ---
 
+| ![Title Screen](screenshots/titlescreen.png) | ![Main Screen](screenshots/mainscreen.png) |
+| :---: | :---: |
+| ![Advanced Options 1](screenshots/advopt1.png) | ![Advanced Options 2](screenshots/advopt2.png) |
+| ![Password Screen](screenshots/passwordscreen.png) | ![Race Details](screenshots/racedetails.png) |
+| ![Gameplay 1](screenshots/gameplay1.png) | ![Gameplay 2](screenshots/gameplay2.png) |
+| ![Gameplay 3](screenshots/gameplay3.png) | ![Race Results](screenshots/raceresults.png) |
+
 ## ✨ Features
 
 - **Native Windows Application:** Compiled using .NET 10 Native AOT.
