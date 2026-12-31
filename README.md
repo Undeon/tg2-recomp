@@ -3,193 +3,199 @@
 
 **A native Windows reimplementation of Top Gear 2.**
 
-Uma reimplementação nativa de Top Gear 2, desenvolvida para Windows x64 com .NET 10 Native AOT. Sem necessidade de emulador externo, sem telemetria e sem conexão com a internet.
+Top Gear 2 Recomp is an independent reimplementation of the classic SNES racing game, built for Windows x64 using .NET 10 Native AOT.
 
-O objetivo é reproduzir a experiência original do clássico de SNES, preservando sua jogabilidade e aprimorando sua apresentação visual com recursos modernos.
+The project aims to preserve the original gameplay while introducing modern improvements to graphics, presentation, and overall experience — without requiring an external emulator.
 
-> **BYOR — Bring Your Own ROM:** nenhuma ROM ou conteúdo protegido por direitos autorais é distribuído com este projeto.
+> **BYOR — Bring Your Own ROM:** No copyrighted game ROMs or original game assets are distributed with this project.
 
-[Download](https://github.com/Undeon/tg2-recomp/releases/latest) · [Reportar um problema](https://github.com/Undeon/tg2-recomp/issues) · [Changelog](CHANGELOG.md)
+[Download Latest Release](https://github.com/Undeon/tg2-recomp/releases/latest) · [Report a Bug](https://github.com/Undeon/tg2-recomp/issues) · [Changelog](changelog.md)
 
 ---
 
-## ✨ Destaques
+## ✨ Features
 
-- **Reimplementação nativa:** executável Windows x64 compilado com .NET 10 Native AOT.
-- **Sem emulador externo:** execução independente, sem precisar configurar um emulador de SNES.
-- **Widescreen nativo:** suporte a apresentação 16:9 sem simplesmente esticar a imagem original.
-- **Modo CRT:** opções de proporção 4:3 e molduras CRT.
-- **Integer Scaling:** escalonamento inteiro para preservar a nitidez dos pixels.
-- **Save States:** dez slots para salvar e carregar o progresso durante o jogo.
-- **Multiplayer:** suporte aos modos de corrida para um ou dois jogadores.
-- **Idiomas:** inglês e português brasileiro.
-- **Gratuito:** sem anúncios, telemetria ou conexão com servidores externos.
+- **Native Windows Application:** Compiled using .NET 10 Native AOT.
+- **No External Emulator:** Runs independently without requiring a SNES emulator.
+- **Native Widescreen:** 16:9 presentation without simply stretching the original image.
+- **CRT Display Options:** Classic 4:3 presentation and CRT bezels.
+- **Integer Scaling:** Preserves pixel sharpness when scaling the image.
+- **Save States:** Ten save slots to save and restore game progress.
+- **Multiplayer:** Support for one or two players.
+- **Localization:** English and Brazilian Portuguese.
+- **Lightweight:** No advertisements, telemetry, or internet connection required.
+- **Free:** The project is completely free to download and use.
 
-## 📥 Download e instalação
+## 📥 Download & Installation
 
-Acesse a página de releases para baixar a versão mais recente:
+Download the latest release from the official GitHub releases page:
 
-**[⬇️ Baixar Top Gear 2 Recomp](https://github.com/Undeon/tg2-recomp/releases/latest)**
+**[⬇️ Download Top Gear 2 Recomp](https://github.com/Undeon/tg2-recomp/releases/latest)**
 
-1. Baixe o arquivo `TopGear2-Recomp-win-x64.zip`.
-2. Extraia o conteúdo para uma pasta de sua preferência.
-3. Obtenha uma cópia legal da ROM original **Top Gear 2 (USA)**.
-4. Coloque a ROM dentro da pasta `rom/` ou diretamente ao lado do executável.
-5. Execute `Top Gear 2 Recomp.exe`.
+### Installation
 
-Não é necessário instalar um emulador ou configurar um ambiente .NET separadamente para executar a versão publicada.
+1. Download `TopGear2-Recomp-win-x64.zip`.
+2. Extract the archive to a folder of your choice.
+3. Obtain your own legal copy of the original **Top Gear 2 (USA)** ROM.
+4. Place the ROM inside the `rom/` directory or alongside the executable.
+5. Run `Top Gear 2 Recomp.exe`.
 
-### ROM necessária
+No external emulator or separate .NET installation is required to run the published release.
 
-O programa requer uma ROM limpa, sem cabeçalho, correspondente à versão americana de Top Gear 2.
+### Required ROM
 
-| Propriedade | Valor |
+The application requires a clean, headerless ROM image corresponding to the original US release of Top Gear 2.
+
+| Property | Value |
 |---|---|
-| Jogo | Top Gear 2 (USA) |
-| Formatos | `.sfc` ou `.smc` |
-| Tamanho | 1.048.576 bytes (1 MiB) |
+| Game | Top Gear 2 (USA) |
+| Supported extensions | `.sfc`, `.smc` |
+| File size | 1,048,576 bytes (1 MiB) |
 | SHA-256 | `76B2702C4BE8B668C1017F2817C280283C275EAA41535BF6FFA8B2D2220B68C6` |
 | SHA-1 | `8AC5DAB79B319DEB525DE73F9A51877DF7A7ED9F` |
 | CRC32 | `2B88BEE8` |
 
-O nome do arquivo da ROM não importa, desde que tenha a extensão `.sfc` ou `.smc` e corresponda à imagem esperada.
+The ROM filename does not matter, provided it uses a supported extension and matches the expected ROM image.
 
-**Importante:** o projeto não fornece, hospeda ou distribui ROMs. O usuário é responsável por obter e utilizar sua própria cópia legal.
+> **Important:** This project does not provide, host, or distribute ROM files. Users are responsible for obtaining and using their own legal copies.
 
-## 🎮 Recursos e funcionalidades
+## 🎮 Features in Detail
 
-### Opções avançadas de vídeo
+### Advanced Display Options
 
-A versão 0.2.0 introduziu o submenu **ADVANCED OPTIONS**, disponível em inglês e português brasileiro.
+Version 0.2.0 introduced the **ADVANCED OPTIONS** submenu, providing greater control over the game's visual presentation.
 
-As opções incluem:
+Available options include:
 
-| Opção | Descrição |
+| Option | Description |
 |---|---|
-| Fullscreen | Executa o jogo em tela cheia. |
-| CRT 4:3 | Apresentação com proporção clássica. |
-| Widescreen 16:9 | Apresentação em formato widescreen nativo. |
-| Integer Scaling | Escalonamento inteiro da imagem. |
-| Integer Overscale | Opção de escalonamento ampliado. |
-| CRT Bezels | Molduras CRT ao redor da imagem. |
+| Fullscreen | Run the game in fullscreen mode. |
+| CRT 4:3 | Classic 4:3 display presentation. |
+| Widescreen 16:9 | Native widescreen presentation. |
+| Integer Scaling | Integer-based image scaling. |
+| Integer Overscale | Overscaled integer presentation. |
+| CRT Bezels | CRT-style decorative bezels. |
 
-As opções incompatíveis são gerenciadas automaticamente para evitar combinações conflitantes. As preferências são salvas automaticamente.
+Display preferences are saved automatically. Incompatible combinations are handled automatically to prevent conflicting settings.
 
-### Widescreen nativo
+### Native Widescreen
 
-O suporte a 16:9 vai além da ampliação da imagem.
+Widescreen support goes beyond simply stretching the original image.
 
-Diversas telas foram adaptadas para a resolução interna de 400 × 224 pixels, preservando a proporção e evitando distorções.
+Multiple game screens have been adapted to a native internal resolution of **400 × 224 pixels**, preserving image proportions and avoiding distortion.
 
-Entre as telas contempladas estão:
+Adapted screens include:
 
-- Menus e configurações.
-- Seleção e introdução das pistas.
-- Telas de senha e continuação.
-- Resultados das corridas.
-- Telas de qualificação.
-- Corridas para um ou dois jogadores.
+- Main menus and configuration screens.
+- Track selection and introduction screens.
+- Password and continue screens.
+- Race results.
+- Qualification screens.
+- Single-player and two-player races.
 
-Também foram adicionados elementos gráficos em 4K, incluindo molduras e fundos adaptados aos diferentes formatos de apresentação.
+The project also includes native 4K graphical elements, including bezels and backgrounds adapted to different display formats.
 
 ### Save States
 
-O sistema de save states permite salvar e restaurar o estado da corrida sem depender exclusivamente do sistema original de progresso.
+The built-in Save State system allows players to save and restore their current game state independently of the original progression system.
 
-São disponibilizados dez slots.
+A total of ten save slots are available.
 
-| Tecla | Função |
+| Key | Function |
 |---|---|
-| `F1` | Salvar no slot selecionado. |
-| `F2` | Selecionar o slot anterior. |
-| `F3` | Selecionar o próximo slot. |
-| `F4` | Carregar o slot selecionado. |
+| `F1` | Save to the selected slot. |
+| `F2` | Select the previous slot. |
+| `F3` | Select the next slot. |
+| `F4` | Load the selected slot. |
 
-Os estados incluem informações de progresso da corrida, situação de pausa ou chegada e estado do áudio.
+Save States include race progression, pause and finish states, and audio state information.
 
-O sistema também possui notificações visuais para operações de salvamento e carregamento, além de tratamento para arquivos antigos ou incompatíveis.
+The system also provides visual notifications for save and load operations, along with handling for outdated or incompatible files.
 
-### Física e fidelidade ao original
+### Gameplay Accuracy & Physics
 
-A reimplementação busca reproduzir o comportamento do Top Gear 2 original, incluindo detalhes da simulação.
+The reimplementation aims to reproduce the original Top Gear 2 gameplay behavior, including details of its physics simulation.
 
-Entre os aprimoramentos estão:
+Improvements include:
 
-- Cálculo de direção baseado na velocidade real da simulação.
-- Reprodução mais fiel da força centrífuga nas curvas.
-- Correções na resposta do volante e no estado de derrapagem.
-- Ajustes de atrito em zebras, grama, terra, areia e neve.
-- Correção da ordem de processamento das colisões nas bordas da pista.
-- Partículas animadas de poeira, grama e terra geradas pelas rodas traseiras.
-- Fumaça dos pneus nas zebras com comportamento compatível com o jogo original.
+- Steering calculations based on actual simulation speed.
+- More accurate centrifugal force during cornering.
+- Corrections to steering response and drifting behavior.
+- Improved friction handling across curbs, grass, dirt, sand, and snow.
+- Corrected collision processing order near track boundaries.
+- Animated dust, grass, and dirt particles generated by rear wheels.
+- Tire smoke effects when driving over curbs.
 
-## 🌎 Idiomas
+## 🌎 Localization
 
-O projeto disponibiliza os seguintes idiomas:
+Top Gear 2 Recomp currently supports:
 
 - English (`en-US`)
-- Português brasileiro (`pt-BR`)
+- Brazilian Portuguese (`pt-BR`)
 
-O idioma pode ser configurado pelo arquivo `TopGear2.cfg`:
+The game language can be configured through `TopGear2.cfg`:
+
+```ini
+Language=en-US
+```
+
+Or:
 
 ```ini
 Language=pt-BR
 ```
 
-Traduções adicionais da comunidade são bem-vindas por meio de Pull Requests na pasta `assets/texts/`.
+Community translations are welcome through Pull Requests in the `assets/texts/` directory.
 
-## ⚙️ Configuração
+## ⚙️ Configuration
 
-O arquivo `TopGear2.cfg` permite personalizar as configurações do jogo.
+The `TopGear2.cfg` file allows players to customize game settings.
 
-As principais seções incluem:
+The main configuration sections include:
 
-- `[P1]`: configurações e mapeamento de teclas do jogador 1.
-- `[P2]`: configurações e mapeamento de teclas do jogador 2.
-- `[Game]`: preferências gerais do jogo.
+- `[P1]`: Player 1 settings and key bindings.
+- `[P2]`: Player 2 settings and key bindings.
+- `[Game]`: General game preferences.
 
-As opções de apresentação também podem ser ajustadas diretamente pelo menu ADVANCED OPTIONS.
+Display settings can also be configured directly through the ADVANCED OPTIONS menu.
 
-Recomenda-se fechar o jogo antes de editar manualmente o arquivo de configuração.
+It is recommended to close the game before manually editing the configuration file.
 
-## 🔒 Segurança e integridade
+## 🔒 Security & Integrity
 
-O projeto não utiliza telemetria e não precisa de conexão com a internet para funcionar.
+Top Gear 2 Recomp does not use telemetry and does not require an internet connection to operate.
 
-As versões publicadas disponibilizam hashes SHA-256 para verificação da integridade dos arquivos.
+Published releases provide SHA-256 hashes to help users verify file integrity.
 
-### Verificação da versão 0.2.0
+### Version 0.2.0 Checksums
 
-| Arquivo | Tamanho | SHA-256 |
+| File | Size | SHA-256 |
 |---|---:|---|
-| `Top Gear 2 Recomp.exe` | 2,57 MB | `FEC4D6F5228DE5A4C0B2D5DCA4AED226E6C644106222AEB25EAA0AA7C1CCD874` |
-| `assets.pak` | 11,65 MB | `D158178DE7DA7F549AFB72C8E677C392745DD084E8AD61C787A3BCF06D648153` |
-| `TopGear2-Recomp-win-x64.zip` | 13,69 MB | `60F6ECD1E8029F404D27E5061076951C7A197D051F179AF8551DFC134C702A46` |
+| `Top Gear 2 Recomp.exe` | 2.57 MB | `FEC4D6F5228DE5A4C0B2D5DCA4AED226E6C644106222AEB25EAA0AA7C1CCD874` |
+| `assets.pak` | 11.65 MB | `D158178DE7DA7F549AFB72C8E677C392745DD084E8AD61C787A3BCF06D648153` |
+| `TopGear2-Recomp-win-x64.zip` | 13.69 MB | `60F6ECD1E8029F404D27E5061076951C7A197D051F179AF8551DFC134C702A46` |
 
-**Verificação no VirusTotal:** [Consultar VirusTotal](https://www.virustotal.com/)
+Windows SmartScreen may display a warning when launching the application for the first time. This can happen with executables that do not have an established Windows reputation or recognized code-signing certificate.
 
-O Windows SmartScreen pode exibir um aviso na primeira execução. Isso pode acontecer com executáveis que não possuem uma assinatura de reputação reconhecida pelo Windows.
+Always download releases from official project channels and verify their checksums before running them.
 
-Sempre baixe os arquivos pelos canais oficiais e confira seus hashes antes de executar.
+## 🤝 Contributing
 
-## 🤝 Contribuições
+Although the reimplementation source code is private, contributions related to documentation, localization, and bug reports are welcome.
 
-Embora o código-fonte da reimplementação seja privado, contribuições relacionadas à documentação, traduções e relatos de problemas são bem-vindas.
+You can contribute by:
 
-Você pode contribuir através de:
+- **Reporting Issues:** Report bugs or suggest improvements through [GitHub Issues](https://github.com/Undeon/tg2-recomp/issues).
+- **Submitting Pull Requests:** Contribute community translations and documentation improvements through [Pull Requests](https://github.com/Undeon/tg2-recomp/pulls).
 
-- [Issues](https://github.com/Undeon/tg2-recomp/issues): reporte bugs e sugira melhorias.
-- [Pull Requests](https://github.com/Undeon/tg2-recomp/pulls): contribua com traduções e documentação.
-- [Patreon](https://www.patreon.com/): apoie o desenvolvimento e participe das discussões sobre futuras melhorias.
+## 📌 About
 
-## 📌 Sobre o projeto
+Top Gear 2 Recomp is an independent project dedicated to reimplementing a classic racing game.
 
-Top Gear 2 Recomp é um projeto independente de reimplementação de um clássico dos jogos de corrida.
+This project is not affiliated with, sponsored by, or endorsed by Nintendo, Kemco, or any of the respective rights holders of Top Gear 2.
 
-O projeto não é afiliado, patrocinado ou endossado pela Nintendo, Kemco ou pelos detentores dos direitos de Top Gear 2.
+The reimplementation source code is proprietary and closed-source to prevent unauthorized reuse of the development work.
 
-O código-fonte da reimplementação é fechado para evitar reutilização não autorizada do trabalho desenvolvido.
+The project is and will remain free to download and use.
 
-O jogo é e continuará sendo gratuito.
-
-**Obrigado por apoiar o projeto e manter vivo o legado de Top Gear 2!** 🏁
+**Thank you for supporting the project and keeping the legacy of Top Gear 2 alive!** 🏁
