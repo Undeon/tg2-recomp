@@ -23,7 +23,7 @@ The project aims to preserve the original gameplay while introducing modern impr
 
 ## ✨ Features
 
-- **Native Windows Application:** Compiled using .NET 10 Native AOT.
+- **Native PC Application:** Compiled using .NET 10 Native AOT.
 - **No External Emulator:** Runs independently without requiring a SNES emulator.
 - **Native Widescreen:** 16:9 presentation without simply stretching the original image.
 - **CRT Display Options:** Classic 4:3 presentation and CRT bezels.
@@ -32,6 +32,7 @@ The project aims to preserve the original gameplay while introducing modern impr
 - **Multiplayer:** Support for one or two players.
 - **Localization:** English and Brazilian Portuguese.
 - **Lightweight:** No advertisements, telemetry, or internet connection required.
+- **Controller Support:** Native SDL3 gamepad support for up to 2 players with hot-plug (Xbox, PlayStation, Nintendo, 8BitDo, etc).
 - **Free:** The project is completely free to download and use.
 
 ## 📥 Download & Installation
