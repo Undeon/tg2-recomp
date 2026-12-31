@@ -9,7 +9,8 @@ The project aims to preserve the original gameplay while introducing modern impr
 
 > **BYOR — Bring Your Own ROM:** No copyrighted game ROMs or original game assets are distributed with this project.
 
-[Download Latest Release](https://github.com/Undeon/tg2-recomp/releases/latest) · [Report a Bug](https://github.com/Undeon/tg2-recomp/issues) · [Changelog](changelog.md)
+[Download Latest Release](https://github.com/Undeon/tg2-recomp/releases/latest) · [Report a Bug](https://github.com/Undeon/tg2-recomp/issues) · [Changelog](changelog.md) 
+[Download Latest Release](https://github.com/Undeon/tg2-recomp/releases/latest) · [Report a Bug](https://github.com/Undeon/tg2-recomp/issues) · [YouTube](https://www.youtube.com/@Undeon) · [Patreon](https://www.patreon.com/cw/Undeon)
 
 ---
 
@@ -152,8 +153,6 @@ Or:
 Language=pt-BR
 ```
 
-Community translations are welcome through Pull Requests in the `assets/texts/` directory.
-
 ## ⚙️ Configuration
 
 The `TopGear2.cfg` file allows players to customize game settings.
@@ -185,6 +184,16 @@ Published releases provide SHA-256 hashes to help users verify file integrity.
 Windows SmartScreen may display a warning when launching the application for the first time. This can happen with executables that do not have an established Windows reputation or recognized code-signing certificate.
 
 Always download releases from official project channels and verify their checksums before running them.
+
+## 🛠️ Development & AI Transparency
+
+The codebase uses AI-assisted code generation, but it is **not** the result of a simple one-shot prompt (e.g., *"make a Top Gear 2 clone in C#"*).
+
+- **Custom Skills & Engineering Rules:** Code generation is guided by custom-built skills, strict rules, and architectural guidelines designed to enforce code quality and consistency.
+- **Extensive Manual Validation:** Physics, 60 FPS timing, widescreen projection, audio, and UI are continuously tested, debugged, and validated against the original SNES behavior.
+- **Iterative Refinement:** Every subsystem goes through repeated cycles of regression testing, bug fixing, and refactoring rather than accepting raw generated output.
+
+AI is used as a code synthesis tool; architecture, quality standards, debugging, and final verification are human-driven.
 
 ## 🤝 Contributing
 
