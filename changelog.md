@@ -1,6 +1,24 @@
 
 # Changelog
 
+## [0.2.1] - Gameplay, Audio & Widescreen Seam Fixes
+
+### Added
+- Made the ADVANCED OPTIONS menu scrollable with wider vertical row spacing.
+- Added the ENGINE SOUND FIX toggle to load the Player 1 engine sample into DSP slot `1C` in single-player mode.
+- Added the KM/H FIX toggle for optional corrected KM/H speedometer conversion.
+- Added the AI DECEL FIX toggle for optional corrected AI deceleration behavior.
+
+### Fixed
+- Fixed background flickering along the left and right widescreen seams during turns by rendering the true `sx=0` and `sx=255` columns instead of duplicating adjacent margin columns.
+- Fixed widescreen BG2 side margins being incorrectly masked when the finish banner lies only outside the central 256 px viewport.
+- Fixed 1P exhaust and Nitro sprites disappearing in heavy traffic by emitting them before opponent cars consume the sprite tile budget.
+- Fixed full-RPM launch wheelspin behavior at race start.
+- Fixed KM/H and MPH speedometer calculations to derive directly from internal speed without double truncation.
+- Fixed post-finish autopilot speed to use the raw internal speed value matching the original ROM.
+- Fixed the FUEL LOW sound effect.
+- Fixed the tire skid sound loop to stop immediately when crossing the finish line without overwriting post-finish beeps.
+
 ## [0.2.0] - Advanced Options
 
 ### Added
@@ -54,6 +72,7 @@
 - Initial English and Brazilian Portuguese language support.
 - Configuration through `TopGear2.cfg`.
 
+[0.2.1]: https://github.com/Undeon/tg2-recomp/releases/tag/v0.2.1
 [0.2.0]: https://github.com/Undeon/tg2-recomp/releases/tag/v0.2.0
 [0.1.1]: https://github.com/Undeon/tg2-recomp/releases/tag/v0.1.1
 [0.1.0]: https://github.com/Undeon/tg2-recomp/releases/tag/v0.1.0
